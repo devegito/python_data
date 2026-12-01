@@ -1,2 +1,2 @@
-message = "Hello Python Crash Course reader!"
-print(mesage)
+message = "Goku has reached Super Saiyan!"
+print(message)
