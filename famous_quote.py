@@ -1,2 +1,1 @@
-quote='Bruce Lee once said, "Be Like Water."'
-print(quote)
+print('Master Roshi once said, "Work hard, study well, and eat and sleep plenty! That is the Turtle Hermit way!"')
