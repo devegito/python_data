@@ -1,29 +1,24 @@
-protagonists=['Goku','Naruto']
-print(protagonists)
-protagonists.append("Ichigo")
-print(protagonists)
-protagonists.insert(1, "Luffy")
-print(protagonists)
-protagonists.insert(2, "Natsu")
-protagonists.insert(3, "Melodias")
-print(protagonists)
-del protagonists [1]
-print(protagonists)
-last_protagonist=protagonists.pop()
-print(protagonists)
-print(last_protagonist)
-protagonists.remove("Melodias")
-print(protagonists)
-protagonists.append("Lelouch")
-protagonists.append("Guts")
-protagonists.append("Eren")
-protagonists.append("Light")
-print(sorted(protagonists))
-print(protagonists)
-protagonists.reverse()
-print(protagonists)
-protagonists.reverse()
-print(protagonists)
-protagonists.sort()
-print(protagonists)
-print(len(protagonists))
+locations = [
+    'namek',
+    'earth',
+    'vegeta',
+    'yardrat',
+    'kai realm'
+]
+print(f"Original list has {len(locations)} items: {locations}")
+
+locations.append('beerus planet')
+locations.insert(0, 'korin tower')
+print(f"\nAfter append and insert: {locations}")
+
+del locations[6]
+popped_item = locations.pop()
+locations.remove('earth')
+print(f"\nPopped items: {popped_item}")
+print(f"After del, pop, and remove: {locations}")
+
+print(f"\nTemporarily sorted: {sorted(locations)}")
+locations.reverse()
+print(f"Reversed list: {locations}")
+locations.sort()
+print(f"Permanently sorted: {locations}")
