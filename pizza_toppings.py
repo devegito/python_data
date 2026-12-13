@@ -1,8 +1,6 @@
 prompt = "\nEnter your pizza topping."
 prompt += "\nType 'quit' to Stop: "
 
-toppings = input(prompt)
-
 while True:
     toppings = input(prompt)
     if toppings == 'quit':
