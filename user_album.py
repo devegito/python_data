@@ -1,4 +1,4 @@
-def make_album(artist_name, album_title, number_of_songs=''):
+def make_album(artist_name, album_title, number_of_songs=None):
     """Build a dictionary describing a training music album."""
     album = {
         'artist' : artist_name.capitalize(),
@@ -24,6 +24,8 @@ while True:
     if title.lower() == 'q':
         break
 
-    album_dict = make_album(artist, title)
+    songs = int(input("Num of Albums: "))
+
+    album_dict = make_album(artist, title, songs)
 
     print(f"\nCreated Album Profile:\n{album_dict}")
