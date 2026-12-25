@@ -3,9 +3,8 @@ def make_great(magician_list):
     while magician_list:
         spell = f"{magician_list.pop()} the Great"
         great_magicians.append(spell.title())
-        
-    for magician in great_magicians:
-        magician_list.append(magician)
+    
+    return(great_magicians)
         
 
 
@@ -22,5 +21,7 @@ magician_names = [
     'moro'
 ]
 
-make_great(magician_names)
+great_magicians = make_great(magician_names.copy())
 show_magicians(magician_names)
+great_magicians.reverse()
+show_magicians(great_magicians)
