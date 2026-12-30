@@ -5,19 +5,13 @@ class Restaurant:
         self.restaurant_name = restaurant_name
         self.cusine_type = cusine_type
 
-    def describe_restaurant(self):
-        """Prints Restaurant name and Cusine type"""
-        print(f"\nRestaurant Name: The {self.restaurant_name.title()} Restaurant | Cusine Type: " 
-              f"{self.cusine_type.title()}"
-              
-        )
-
-    def open_restaurant(self):
-        print(
-            f"\nThe {self.restaurant_name.title()} Restaurant is now Open!"
-        )
-
 new_restaurant = Restaurant('Kame Dinner', 'Japanese Cusine')
 
-new_restaurant.describe_restaurant()
-new_restaurant.open_restaurant()
+print(f"\nRestaurant Name: The {new_restaurant.restaurant_name.title()} Restaurant | Cusine Type: " 
+      f"{new_restaurant.cusine_type.title()}"
+              
+)
+
+print(
+    f"\nThe {new_restaurant.restaurant_name.title()} Restaurant is now Open!"
+)
