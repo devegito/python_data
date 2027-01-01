@@ -1,15 +1,15 @@
 class Restaurant:
     """Blueprint for a restaurant"""
-    def __init__(self, restaurant_name, cusine_type, number_served=0):
-        """Takes the name and cusine type of the restaurant with the number of customers served"""
+    def __init__(self, restaurant_name, cuisine_type, number_served=0):
+        """Takes the name and cuisine type of the restaurant with the number of customers served"""
         self.restaurant_name = restaurant_name
-        self.cusine_type = cusine_type
+        self.cuisine_type = cuisine_type
         self.number_served = number_served
 
     def describe_restaurant(self):
-        """Prints the Restaurant name and Cusine Type"""
+        """Prints the Restaurant name and Cuisine Type"""
         print(f"\nRestaurant Name: {self.restaurant_name.title()} |"
-              f" Cusine Type: {self.cusine_type.title()}"      
+              f" Cuisine Type: {self.cuisine_type.title()}"      
         )
 
     def open_restaurant(self):
@@ -31,15 +31,24 @@ class Restaurant:
         else:
             print(f"\nError: Customer numbers should be positive!")
 
+    def set_number_served(self, number_served):
+        if number_served >= self.number_served:
+            self.number_served = number_served
+        else:
+            print(
+                f"You cannot lower the number of customer served!"
+            )
 
-kame_dinner = Restaurant('kame dinner', 'japanese cusine')
+kame_dinner = Restaurant('kame dinner', 'japanese cuisine')
 capsule_cafe = Restaurant('capsule cafe', 'japanese western')
-buu_bakery = Restaurant('buu bakery', 'western cusine')
+buu_bakery = Restaurant('buu bakery', 'western cuisine')
 
 kame_dinner.describe_restaurant()
 kame_dinner.open_restaurant()
-kame_dinner.increment_customer_served(5)
+kame_dinner.increment_customer_served(15)
 kame_dinner.customers_served()
-kame_dinner.increment_customer_served(6)
+kame_dinner.increment_customer_served(50)
 kame_dinner.customers_served()
-kame_dinner.increment_customer_served(-2)
+kame_dinner.increment_customer_served(25)
+kame_dinner.customers_served()
+kame_dinner.set_number_served(10)
