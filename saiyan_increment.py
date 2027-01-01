@@ -24,8 +24,6 @@ goku.show_power()
 
 goku.train(1500)
 
-goku.show_power()
-
 goku.train(-50)
 
 goku.show_power()
